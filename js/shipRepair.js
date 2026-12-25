@@ -806,7 +806,9 @@
           top: 50%;
           left: 50%;
           transform: translate(-50%, -50%) scale(0.9);
-          width: 500px;
+          width: min(500px, calc(100vw - 16px));
+          max-width: calc(100vw - 16px);
+          box-sizing: border-box;
           max-height: 80vh;
           background: linear-gradient(135deg, #0a1a0a 0%, #001100 50%, #0a0a1a 100%);
           border: 3px solid #00ff41;
@@ -1068,6 +1070,7 @@
         /* ===== TABS ===== */
         .garage-tabs {
           display: flex;
+          flex-wrap: wrap;
           gap: 5px;
           margin-bottom: 15px;
           border-bottom: 2px solid #333;
